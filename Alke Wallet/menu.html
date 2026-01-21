@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Alke Wallet</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous"> 
+   <link rel=" stylesheet" href="Assets/CSS/style.css"> 
+</head>
+
+<body>
+<header>
+<nav class="navbar navbar-white bg-white fixed-top">
+     <div class="container-fluid">
+    <a class="navbar-brand" href="#">Alke Wallet</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-white" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel"></h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+                <div class="offcanvas-body">            
+                  <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                   <li class="nav-item" data-bs-toggle="modal" data-bs-target="#exampleModal">                         
+                          <a class="nav-link" href="#">Cerrar Sesión</a>
+                        </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Preguntas Frecuentes</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Seguridad
+            </a>
+            <ul class="dropdown-menu dropdown-menu-white">
+              <li><a class="dropdown-item" href="#">Cambiar Clave</a></li>
+              <hr class="dropdown-divider">
+              <li><a class="dropdown-item" href="#">Bloquear Tarjeta</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Solicitar ayuda técnica</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+</header>
+
+<main>
+<!-- Tarjeta virtual -->
+ <br>
+    <div class="card text-white mt-5" style="width:370px; height: 200px;">
+      <div class="card-body">
+        <h5>Alke Wallet Card </h5>
+        <img src="Assets/img/chip.jpg" alt="login-icon"style="height: 2rem"
+        />
+        <p> N°001223456789</p>
+       <p class="fs-4 mt-1 text-white">$2.132.950</p>      
+        </div>
+    </div>
+<br>
+<div class="mb-3" id="">
+<!-- Alerta inicialmente oculta -->
+<div id="leyenda" class="alert alert-primary alert-dismissible fade show" role="alert" style="display: none;">
+  ¡Redirigiendo a Depositar!
+</div>
+</div>
+<div class="mb-3" id="">
+<!-- Alerta inicialmente oculta -->
+<div id="leyendaUno" class="alert alert-primary alert-dismissible fade show" role="alert" style="display: none;">
+  ¡Redirigiendo a Enviar Dinero!
+</div>
+</div>
+
+<div class="mb-3" id="">
+<!-- Alerta inicialmente oculta -->
+<div id="leyendaDos" class="alert alert-primary alert-dismissible fade show" role="alert" style="display: none;">
+  ¡Redirigiendo a Últimos Movimientos!
+</div>
+</div>
+
+<div class="container">
+<div class="caja">
+    <h2 class="text-justify">¿Qué quieres hacer?<h1>
+      <br>
+        <div class="row mb-3">
+            <div class="col">
+                <button id="btnDeposit" class="btn btn-main">Depositar</button>
+                <button id="btnEnviar" class="btn btn-main">Enviar Dinero</button>
+                <button id="btnultimosMovimientos" class="btn btn-main">Últimos Movimientos</button>
+              </div>
+              </div>
+              </div>
+              </div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-white text-white text-center py-4 mt-5">
+        <p class="mb-3">© 2025 Alke Wallet - Todos los derechos reservados</p>
+            <!-- Redes sociales -->
+            <div class="d-flex justify-content-center gap-3">
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-white fs-4">
+                    <i class="bi bi-facebook"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="text-white fs-4">
+                    <i class="bi bi-twitter"></i>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-white fs-4">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-white fs-4">
+                    <i class="bi bi-linkedin"></i>
+                </a>
+            </div>
+</footer>
+
+    <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content bg-white">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Cerrando sesión</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="input-group mb-3">
+                    <p>Has cerrado tu sesión</p>      
+                    </div>
+                <div class="input-group mb-3">
+                </div>
+                </div>
+                <div class="modal-footer">
+                    <a href="index.html" class="btn btn-main">Ir a Alke Wallet</a>
+                    <a href="menu.html">Volver</a>
+                    </button>
+                </div>
+                </div>
+                </div>
+                </div>
+                </div>
+<!-- enlaces JavaScript -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        <script src="Assets/js/index.js"></script>
+        <script src="Assets/js/botones.js"></script>
+</body>
+</html>
+
+
+
